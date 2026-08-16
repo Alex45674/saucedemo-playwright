@@ -1,4 +1,5 @@
 # SauceDemo Playwright Test Automation
+[![Playwright Tests](https://github.com/Alex45674/saucedemo-playwright/actions/workflows/playwright.yml/badge.svg)](https://github.com/Alex45674/saucedemo-playwright/actions/workflows/playwright.yml)
 
 End-to-end test automation project built with **Playwright and TypeScript**, demonstrating a maintainable approach to automated regression testing for a web-based e-commerce application.
 
