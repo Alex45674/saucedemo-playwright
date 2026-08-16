@@ -1,0 +1,29 @@
+{
+  "name": "saucedemo-playwright",
+  "version": "1.0.0",
+  "description": "End-to-end QA automation portfolio project for SauceDemo using Playwright and TypeScript.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "qa",
+    "test-automation",
+    "e2e-testing"
+  ],
+  "author": "Alex Portess",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2"
+  }
+}
